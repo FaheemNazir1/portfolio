@@ -48,8 +48,30 @@ export const projects = [
     ],
     tech: ['React 19', 'TypeScript', 'Tailwind CSS', 'FastAPI', 'Firebase Auth', 'SQLite', 'PyMuPDF', 'Python'],
     github: 'https://github.com/FaheemNazir1/PaperPilot',
-    live: 'https://paperpilot-eta.vercel.app',
+    live: 'https://paperpilot-eta.vercel.app/',
     image: '/paperpilot.png',
+  },
+  {
+    id: 'flux',
+    featured: true,
+    badge: 'New · Systems / C++',
+    cats: ['fullstack'],
+    title: 'Flux',
+    subtitle: 'Local Desktop Search & Indexing Engine · 2026',
+    summary:
+      'C++17 Windows search engine that indexes chosen folders into SQLite and finds files by name or by the words inside them.',
+    description:
+      'A native Windows desktop search engine written in C++17. Choose folders or drives, and Flux records file names and reads their contents into a SQLite index using multithreaded indexing, then finds files by part of the name or by the words inside them across every registered root without re-scanning. Content search covers text and source code, HTML, XML, RTF, PDF, Word, PowerPoint, Excel, OpenDocument, e-mail, e-books and supported documents inside ZIP archives. Ships with a CLI, a desktop app, multi-root incremental sync, drive discovery and packaging.',
+    note: 'Flux searches only the folders and drives you register and index, and skips operating-system folders by default.',
+    highlights: [
+      { value: 'C++17', label: 'Native engine' },
+      { value: 'SQLite', label: 'Persistent index' },
+      { value: 'Multi-thread', label: 'Parallel indexing' },
+      { value: 'PDF · DOCX', label: 'Content search' },
+    ],
+    tech: ['C++17', 'SQLite', 'CMake', 'Multithreading', 'Full-Text Search', 'Windows Desktop'],
+    github: 'https://github.com/FaheemNazir1/Flux',
+    image: '/flux.svg',
   },
   {
     id: 'farm2market',

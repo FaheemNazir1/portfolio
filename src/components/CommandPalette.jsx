@@ -3,7 +3,7 @@ import { Search, CornerDownLeft, Compass, FolderGit2, Link2, Download, Mail, Ext
 import { Github, LinkedIn } from './BrandIcons';
 import { projects } from '../data/projects';
 import { scrollToId } from '../utils/scrollToId';
-import resumePdf from '../assets/Faheem_Nazir_Resume.pdf';
+import resumePdf from '../assets/FaheemResume_Updated.pdf';
 
 const SECTIONS = ['home', 'about', 'projects', 'skills', 'education', 'achievements', 'experience', 'services', 'contact'];
 const EMAIL = 'faheemnazir1234@gmail.com';

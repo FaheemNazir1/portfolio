@@ -130,11 +130,12 @@ Here is a quick directory walkthrough to help you navigate:
 
 ```text
 Portfolio/
-├── public/                 # Static assets (Resume, images, icons)
+├── public/                 # Static assets (images, icons)
 │   ├── developer_portrait.png
-│   └── Faheem_Nazir_Resume.pdf
+│   ├── flux.svg               # Flux project cover
+│   └── ...                    # other project covers, icons
 ├── src/
-│   ├── assets/             # Brand logos & imagery
+│   ├── assets/             # Brand logos, imagery & resume (FaheemResume_Updated.pdf)
 │   ├── components/         # Modular React components
 │   │   ├── About.jsx       # Biography & coding philosophy
 │   │   ├── BrandIcons.jsx  # Customized inline SVG logos
@@ -177,7 +178,7 @@ Want to adjust the template for yourself? Follow this breakdown of files contain
 | **Career Roadmap**| [Experience.jsx](file:///d:/Project/Portfolio/src/components/Experience.jsx)| Rewrite the milestones list (`milestones`), goals checklist, and summary highlights. |
 | **Contact Info** | [Contact.jsx](file:///d:/Project/Portfolio/src/components/Contact.jsx) | Update direct email addresses, phone coordinates, copy clipboard targets, and location names. |
 | **Footer** | [Footer.jsx](file:///d:/Project/Portfolio/src/components/Footer.jsx) | Update copyright notice text and quick links. |
-| **Resume & Avatar**| [public/](file:///d:/Project/Portfolio/public) | Swap out `developer_portrait.png` and `Faheem_Nazir_Resume.pdf` with your custom portrait image and resume PDF. |
+| **Resume & Avatar**| [public/](file:///d:/Project/Portfolio/public) | Swap out `public/developer_portrait.png` and `src/assets/FaheemResume_Updated.pdf` with your custom portrait image and resume PDF. |
 
 ---
 

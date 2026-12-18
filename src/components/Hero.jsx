@@ -4,7 +4,7 @@ import { Github, LinkedIn as Linkedin } from './BrandIcons';
 import CountUp from './CountUp';
 import { useTilt } from '../hooks/useTilt';
 import { scrollToId } from '../utils/scrollToId';
-import resumePdf from '../assets/Faheem_Nazir_Resume.pdf';
+import resumePdf from '../assets/FaheemResume_Updated.pdf';
 
 const TITLES = [
   'Computer Science Engineer',
@@ -37,7 +37,7 @@ const Hero = () => {
   }, [text, isDeleting, loopIndex]);
 
   const stats = [
-    { to: 6, suffix: '', label: 'Projects built' },
+    { to: 7, suffix: '', label: 'Projects built' },
     { to: 350, suffix: '+', label: 'DSA problems solved' },
     { to: 6, suffix: '', label: 'Live deployed apps' },
     { to: 15, suffix: '+', label: 'Technologies' },
